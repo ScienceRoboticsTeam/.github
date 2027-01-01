@@ -1,7 +1,10 @@
 <p align="center">
-  <img src="../assets/banner.png" alt="Science Robotics Team · 具身智能与人形机器人 · Embodied AI &amp; Humanoid Robotics" width="100%">
+  <img src="../assets/banner.png" alt="Science Robotics Team — Embodied AI and Robotics · 具身智能与机器人" width="100%">
 </p>
 
-我们研究具身智能与机器人。
+<br>
 
-We work on embodied AI and robotics.
+<p align="center">
+  <strong>我们研究具身智能与机器人。</strong><br>
+  We work on embodied AI and robotics.
+</p>
